@@ -1,4 +1,3 @@
-/* Calculator Specific Styling */
 .calculator-card {
     background: rgba(255, 255, 255, 0.1);
     backdrop-filter: blur(15px);
@@ -34,7 +33,20 @@ button {
     color: rgb(66, 53, 53);
     cursor: pointer;
 }
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
 
+}
+h1 {
+    margin-bottom: 20px;
+}
+.calculator-card{
+    text-align: center;
+}
 .btn-op { background: rgba(255, 165, 0, 0.6); } /* Orange ops */
 .btn-equal { grid-row: span 2; background: #00d2ff; }
 .btn-zero { grid-column: span 2; }

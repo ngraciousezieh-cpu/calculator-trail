@@ -1,0 +1,52 @@
+.calculator-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 20px;
+    width: 300px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#display {
+    background: rgba(0, 0, 0, 0.2);
+    color: white;
+    font-size: 2.5rem;
+    text-align: right;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow-x: auto;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 20px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    color: rgb(66, 53, 53);
+    cursor: pointer;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+
+}
+h1 {
+    margin-bottom: 20px;
+}
+.calculator-card{
+    text-;
+}
+.btn-op { background: rgba(255, 165, 0, 0.6); } /* Orange ops */
+.btn-equal { grid-row: span 2; background: #00d2ff; }
+.btn-zero { grid-column: span 2; }
